@@ -1,4 +1,3 @@
-week-01/lab-setup.md
 # Security Learning Log
 
 Who I am: [nibras], [Palestine Polytechnic University / 2],
