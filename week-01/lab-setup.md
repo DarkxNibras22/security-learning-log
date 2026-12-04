@@ -5,8 +5,7 @@
 - Docker: Installed using Kali packages.
 
 ## Problems Encountered
-- Docker installation initially failed.
-- Fixed the issue by installing docker.io and starting the Docker service.
+none.(ez)
 
 ## Testing
 - Ran the Docker hello-world test.
