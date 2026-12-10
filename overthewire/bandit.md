@@ -22,4 +22,40 @@ goal: the password in inhere
 commands: cd inhere
           file ./*
           cat ./-file07
-what i learnd : how to use file command          
+what i learnd : how to use file command     
+#Bandit5-6
+goal: the password human-readable
+1033 bytes in size
+not executable
+soo
+commands:find . -type f -size 1033c
+         cat ./maybehere07/.file2    
+what i lernd : to use find and to open a hiden file 
+#Bandit6-7
+goal: the password in owned by user bandit7
+owned by group bandit6
+33 bytes in size
+soo
+commands:find / -user bandit7 -group bandit6 -size 33c 2>/dev/null
+         cat /var/lib/dpkg/info/bandit7.password
+what lernd: more abut find and cat
+#Bandit7-8
+ok that was ez
+goul:The password for the next level is stored in the file data.txt next to the word millionth
+commands: grep millionth from data.txt
+what i lernd: nothing i solve it under 60s
+#Bandit8-9
+goal: The password for the next level is stored in the file data.txt and is the only line of text that occurs only once
+commands: sort data.txt | uniq -u
+what i lernd: alout coomands first time to see and new mecances
+#Bandit9-10
+goal:The password for the next level is stored in the file data.txt in one of the few human-readable strings, preceded by several ‘=’ characters.
+
+commands: strings data.txt | grep "="
+what i lernd: about | and strengs 
+
+
+
+
+
+
