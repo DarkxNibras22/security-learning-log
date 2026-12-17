@@ -7,13 +7,13 @@ what i learnd : nothing
 
 -----
 
-#bandit1-2
+# bandit1-2
 
 goal: its in a a file name -
 Commands: cat./-
 what i learnd : that to open afile names - you need ./ 
 
-#bandit2-3
+# bandit2-3
 
 goal: the password in file name --spaces in this filename--
 so you cant open a file has that name 
@@ -31,7 +31,7 @@ cat .hidden
 
 What I learned: Hidden files start with a dot (.) and ls -la displays hidden files.
 
-#Bandit4-5
+# Bandit4-5
 
 goal: the password in inhere 
 commands: cd inhere
@@ -39,7 +39,7 @@ commands: cd inhere
           cat ./-file07
 what i learnd : how to use file command     
 
-#Bandit5-6
+# Bandit5-6
 
 goal: the password human-readable
 1033 bytes in size
@@ -48,7 +48,7 @@ soo
 commands:find . -type f -size 1033c
          cat ./maybehere07/.file2    
 what i lernd : to use find and to open a hiden file 
-#Bandit6-7
+# Bandit6-7
 
 goal: the password in owned by user bandit7
 owned by group bandit6
@@ -67,13 +67,13 @@ grep millionth data.txt
 
 What I learned: grep searches a file for a specific word or text | i solve it under 60s
 
-#Bandit8-9
+# Bandit8-9
 
 goal: The password for the next level is stored in the file data.txt and is the only line of text that occurs only once
 commands: sort data.txt | uniq -u
 what i lernd: alout coomands first time to see and new mecances
 
-#Bandit9-10
+# Bandit9-10
 
 goal:The password for the next level is stored in the file data.txt in one of the few human-readable strings, preceded by several ‘=’ characters.
 
