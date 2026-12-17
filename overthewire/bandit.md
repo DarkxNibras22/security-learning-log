@@ -3,7 +3,7 @@ goal : its in readme file
 
 Commands: ls
           cat readme
-what i learnd : nothing 
+what i learnd : The cat command can display the contents of a file
 
 -----
 
@@ -18,7 +18,7 @@ what i learnd : that to open afile names - you need ./
 goal: the password in file name --spaces in this filename--
 so you cant open a file has that name 
 commands: cat "./--spaces in this filename--"
-what i learnd : like last time 
+what i learnd : Spaces in filenames can make commands harder to use, so quotation marks can help
 
 # Bandit 3 → 4
 
