@@ -66,7 +66,7 @@ Commands:
 grep millionth data.txt
 
 What I learned: grep searches a file for a specific word or text | i solve it under 60s
-
+The password for the next level is stored in the file data.txt, which contains base64 encoded data
 # Bandit8-9
 
 goal: The password for the next level is stored in the file data.txt and is the only line of text that occurs only once
@@ -80,8 +80,66 @@ goal:The password for the next level is stored in the file data.txt in one of th
 commands: strings data.txt | grep "="
 what i lernd: about | and strengs 
 
+# bandit10-11
 
+ goal: The password for the next level is stored in the file data.txt, which contains base64 encoded data
 
+commands: base64 -d data.txt
 
+what i learned: I learned how to decode Base64-encoded data using the base64 -d command and retrieve the original text
+
+# Bandit 11-12
+
+goal:The password for the next level is stored in the file data.txt, where all lowercase (a-z) and uppercase (A-Z) letters have been rotated by 13 positions
+
+commands: cat data.txt | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+
+what ilearnd: I learned how to decode ROT13 encryption using the Linux tr command by replacing encrypted characters with their original letters
+
+# Bandit 12-13
+
+## Bandit Level 12 → Level 13
+
+### Goal
+The password for the next level was stored in `data.txt`, which was a hexdump of a repeatedly compressed file.
+
+### Commands
+```bash
+mktemp -d
+cp ~/data.txt .
+mv data.txt data.hex
+xxd -r data.hex data
+
+file data
+
+mv data data.gz
+gunzip data.gz
+
+file data
+
+mv data data.bz2
+bunzip2 data.bz2
+
+file *
+
+tar -xf data
+tar -xf data5.bin
+
+mv data6.bin data6.bz2
+bunzip2 data6.bz2
+
+tar -xf data6
+
+mv data8.bin data8.gz
+gunzip data8.gz
+
+file data8
+cat data8
+```
+
+### What I learned
+I learned how to reverse a hexdump using `xxd -r`, identify file types using `file`, and extract repeatedly compressed files using `gzip`, `bzip2`, and `tar`. I also learned how to use temporary directories to safely work with files without modifying the original data.
+i felt like am peeling an onion 
+ 
 
 
