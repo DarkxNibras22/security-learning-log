@@ -140,6 +140,34 @@ cat data8
 ### What I learned
 I learned how to reverse a hexdump using `xxd -r`, identify file types using `file`, and extract repeatedly compressed files using `gzip`, `bzip2`, and `tar`. I also learned how to use temporary directories to safely work with files without modifying the original data.
 i felt like am peeling an onion 
- 
 
+ ## Level 13 → 14
+
+### Commands
+- `ls -la`
+- `exit`
+- `scp`
+- `chmod 600`
+- `ssh -i`
+- `cat`
+
+### What I learned
+- How to use an SSH key.
+- How to copy files using SCP.
+- How to change file permissions.
+- How to log in using SSH without a password.
+- How to read a file using cat.
+
+## Level 14 → 15
+
+### Commands
+- `nc localhost 30000`
+- `cat /etc/bandit_pass/bandit14`
+
+### What I learned
+- What Netcat (nc) does.
+- What localhost means.
+- How to connect to a specific port.
+- How to send data through a network connection.
+- How to receive a response from a server.
 
