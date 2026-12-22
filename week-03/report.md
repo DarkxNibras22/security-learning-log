@@ -1,7 +1,7 @@
 # Week 3 report: Nibras
 
 ## Done
-F1,F2,F3,W1,W2,W3,T1,T4,T7
+F1,F2,W1,W2,W3,T1,T4,T7
 
 ## Tasters
 | Taster | Fun 1-5 | Hard 1-5 | Want more? 
