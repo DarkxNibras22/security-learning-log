@@ -14,7 +14,21 @@ I learned how to use Netcat (nc) to connect to a remote server using a hostname 
 ok i did ahuge mistake i thought that i have to solve this<img width="1233" height="551" alt="image" src="https://github.com/user-attachments/assets/17bac6e5-f62a-4b78-b45c-6852a47cca90" />
 i think its a goog thing thou anaway it was super hard(theat i solved bay mistake that you sent its was super ez) i toke a day
 
+# T4 – Digital Forensics: Secrets in Images
 
+### Challenge 1: information
+I learned how digital images can contain hidden metadata that is not visible when opening them normally. I used ExifTool to inspect image information and discovered that metadata can contain unexpected encoded data.
+<img width="1158" height="537" alt="image" src="https://github.com/user-attachments/assets/12c9e728-5dc8-45c8-b77c-a2cb226fa083" />
+
+### Challenge 2: Glory of the Garden
+I learned that image files may contain hidden information beyond their visible content. This challenge helped me understand how digital forensic tools can reveal information that is not immediately noticeable.
+<img width="1140" height="510" alt="image" src="https://github.com/user-attachments/assets/0c7dfbfb-2519-40a5-a2f7-f137f6834ba3" />
+
+### Personal Reflection
+I genuinely enjoyed T4 and its field, Digital Forensics. I found the idea of discovering hidden information inside ordinary images interesting, and it made me more curious about this area. However, I enjoyed T7 much more.
+
+### Optional Task
+I would like to discuss the optional task included in this assignment with the instructor individually, as I have some specific points I would like to talk about regarding it.
 
 
 ### T7 – OSINT: What Does Your GitHub Leak?
