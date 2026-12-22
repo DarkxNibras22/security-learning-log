@@ -19,8 +19,8 @@ i think its a goog thing thou anaway it was super hard(theat i solved bay mistak
 
 ### T7 – OSINT: What Does Your GitHub Leak?
 
-I had already changed my Git email to my GitHub noreply address before completing this task. After checking my GitHub settings and testing again, my personal email is no longer exposed in my new activity.
+I had already changed my Git email to my GitHub noreply address before completing this task. After checking my GitHub settings, my personal email is no longer exposed in my new activity.
 
-I learned that older commits may still show the original email because their author information is saved when they are created.
+I learned that older commits may still show the original email because their author information is stored when they are created.
 
-I have been interested in cybersecurity for a long time, not just recently. I genuinely enjoy this field and find learning about privacy, OSINT, and security both interesting and exciting.
+I have been interested in OSINT and digital information gathering for a long time. I genuinely enjoy investigating publicly available information, discovering hidden details, and understanding what digital footprints can reveal about a person. This task was especially interesting to me because it gave me a chance to explore this field myself.
