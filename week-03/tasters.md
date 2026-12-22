@@ -13,3 +13,14 @@ I learned how to use Netcat (nc) to connect to a remote server using a hostname 
 <img width="722" height="515" alt="image" src="https://github.com/user-attachments/assets/3616d326-6a4d-442d-8fea-5a7e6d183e07" />
 ok i did ahuge mistake i thought that i have to solve this<img width="1233" height="551" alt="image" src="https://github.com/user-attachments/assets/17bac6e5-f62a-4b78-b45c-6852a47cca90" />
 i think its a goog thing thou anaway it was super hard(theat i solved bay mistake that you sent its was super ez) i toke a day
+
+
+
+
+### T7 – OSINT: What Does Your GitHub Leak?
+
+I had already changed my Git email to my GitHub noreply address before completing this task. After checking my GitHub settings and testing again, my personal email is no longer exposed in my new activity.
+
+I learned that older commits may still show the original email because their author information is saved when they are created.
+
+I have been interested in cybersecurity for a long time, not just recently. I genuinely enjoy this field and find learning about privacy, OSINT, and security both interesting and exciting.
