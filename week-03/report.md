@@ -11,7 +11,7 @@ F1,F2,F3,W1,W2,W3,T1,T4,T7
 ## The taster I liked most, and why
 T7 i think i love it /why? becose i think its super cool + i did hide every acount from public since 2021 i'm Skilled😎.
 ## Which days I worked, and roughly how long
-all the week exept monday / maybe 15-20 i'm not lying BTY
+all the week exept monday / maybe 15-20 hours i'm not lying BTY
 ## Hardest thing this week
 that i got sick just that 
 ## Questions for the check-in
