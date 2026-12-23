@@ -90,6 +90,38 @@ I genuinely enjoyed T4 and its field, Digital Forensics. I found the idea of dis
 I would like to discuss the optional task included in this assignment with the instructor individually, as I have some specific points I would like to talk about regarding it.
 
 
+# T5 – Crypto: Decode Our Message
+
+## Decoded Message
+
+Small steps every day beat one big weekend. Keep going, Nibras.
+
+## Layers Used
+
+1. ROT13 (Caesar Cipher with a shift of 13 letters).
+2. Base64 Encoding.
+
+The message was decoded by reversing the layers: Base64 first, then ROT13.
+
+## Terminal Commands
+
+First, I decoded the Base64 layer:
+
+```bash
+echo 'RnpueXkgZmdjcmYgcmlyZWwgcW5sIG9ybmcgYmFyIG92dCBqcnJ4cmFxLiBYcnJjIHRidmF0LCBBdm9lbmYu' | base64 -d
+```
+
+Then, I decoded the ROT13 layer:
+
+```bash
+echo 'Fznyy fgcrf rirel qnl orng bar ovt jrrxraq. Xrrc tbvat, Avoenf.' | tr 'A-Za-z' 'N-ZA-Mn-za-m'
+```
+
+## Bonus: Encoding vs Encryption
+
+Encoding changes the representation of data so it can be stored or transmitted easily, while encryption protects data confidentiality using a key.
+
+
 ### T7 – OSINT: What Does Your GitHub Leak?
 
 I had already changed my Git email to my GitHub noreply address before completing this task. After checking my GitHub settings, my personal email is no longer exposed in my new activity.
