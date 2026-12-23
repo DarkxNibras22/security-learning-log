@@ -14,6 +14,65 @@ I learned how to use Netcat (nc) to connect to a remote server using a hostname 
 ok i did ahuge mistake i thought that i have to solve this<img width="1233" height="551" alt="image" src="https://github.com/user-attachments/assets/17bac6e5-f62a-4b78-b45c-6852a47cca90" />
 i think its a goog thing thou anaway it was super hard(theat i solved bay mistake that you sent its was super ez) i toke a day
 
+
+# T3 – Blue Team: Investigate a Server Log
+
+## Q1. How many failed logins are there in total?
+
+There are **17 failed login attempts** in total.
+
+Command:
+```bash
+grep "Failed" ~/auth.log | wc -l
+```
+
+## Q2. Which IP address failed the most times?
+
+The IP address **185.220.101.7** failed the most times, with **8 attempts**.
+
+Command:
+```bash
+grep "Failed" ~/auth.log | grep -o "from [0-9.]*" | sort | uniq -c
+```
+
+## Q3. Which usernames did the attackers try?
+
+The attackers tried these usernames:
+
+- root
+- admin
+- test
+- oracle
+- ubuntu
+- pi
+- deploy
+
+Command:
+```bash
+grep "Failed" ~/auth.log
+```
+
+I reviewed the failed login entries and identified the different usernames manually.
+
+## Q4. Did any attacker get in? Which IP, at what time, and what did they do right after? If you were the defender, what would you do first?
+
+Yes, an attacker successfully logged in using the `deploy` account.
+
+- IP address: 45.142.120.9
+- Time: December 14, 04:40:31
+- Username: deploy
+
+Right after logging in, the attacker used `sudo` to run a command that attempted to read the `/etc/shadow` file.
+
+Commands:
+```bash
+grep "Accepted password" ~/auth.log
+grep "sudo: deploy" ~/auth.log
+```
+
+As a defender, I would first isolate the affected server from the network while preserving logs and evidence for investigation.
+
+
 # T4 – Digital Forensics: Secrets in Images
 
 ### Challenge 1: information
