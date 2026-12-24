@@ -121,6 +121,38 @@ echo 'Fznyy fgcrf rirel qnl orng bar ovt jrrxraq. Xrrc tbvat, Avoenf.' | tr 'A-Z
 
 Encoding changes the representation of data so it can be stored or transmitted easily, while encryption protects data confidentiality using a key.
 
+# T6 – Cloud / DevSecOps: Run It, Then Scan It
+
+## 1. Old Nginx Version
+
+- Image: `nginx:1.14`
+- Operating System: Debian 9.8
+- CRITICAL vulnerabilities: **31**
+
+## 2. New Nginx Version
+
+- Image: `nginx:latest`
+- Operating System: Debian 13.8
+- CRITICAL vulnerabilities: **1**
+
+## 3. Old Version CVE
+
+- CVE: `CVE-2017-8872`
+- Library: `libxml2`
+- Vulnerability: Out-of-bounds Read in `htmlParseTryOrFinish`.
+
+This vulnerability can cause a denial of service or information disclosure when processing certain HTML input.
+
+Reference: https://access.redhat.com/security/cve/cve-2017-8872
+
+## 4. Why Updating Matters
+
+Updating software helps reduce known security vulnerabilities, improve security, and protect systems from potential attacks.
+
+## 5. Conclusion
+
+The scan showed a significant reduction in critical vulnerabilities, from 31 in the old Nginx image to 1 in the latest image.
+
 
 ### T7 – OSINT: What Does Your GitHub Leak?
 
